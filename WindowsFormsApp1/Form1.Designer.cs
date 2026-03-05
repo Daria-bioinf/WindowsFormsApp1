@@ -64,7 +64,7 @@
             this.button1.BackColor = System.Drawing.SystemColors.ScrollBar;
             this.button1.Location = new System.Drawing.Point(182, 127);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(91, 28);
+            this.button1.Size = new System.Drawing.Size(98, 28);
             this.button1.TabIndex = 2;
             this.button1.Text = "Addition";
             this.button1.UseVisualStyleBackColor = false;
@@ -73,12 +73,13 @@
             // button2
             // 
             this.button2.BackColor = System.Drawing.SystemColors.ScrollBar;
-            this.button2.Location = new System.Drawing.Point(295, 127);
+            this.button2.Location = new System.Drawing.Point(279, 127);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(91, 28);
+            this.button2.Size = new System.Drawing.Size(107, 28);
             this.button2.TabIndex = 3;
             this.button2.Text = "Subtraction";
             this.button2.UseVisualStyleBackColor = false;
+            this.button2.Click += new System.EventHandler(this.button2_Click);
             // 
             // label1
             // 

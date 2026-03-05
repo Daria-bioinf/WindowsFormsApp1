@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Calculation_library;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -24,12 +25,23 @@ namespace WindowsFormsApp1
 
         private void button1_Click(object sender, EventArgs e)
         {
-
+            int a = int.Parse(textBox1.Text);
+            int b = int.Parse(textBox2.Text);
+            int result = Calculate.Add(a, b);
+            textBox3.Text = result.ToString();
+           
         }
 
         private void Second_Click(object sender, EventArgs e)
         {
+        }
 
+        private void button2_Click(object sender, EventArgs e)
+        {
+            int a = int.Parse(textBox1.Text);
+            int b = int.Parse(textBox2.Text);
+            int result = Calculate.Sub(a, b);
+            textBox3.Text = result.ToString();
         }
     }
 }
